@@ -1,0 +1,14 @@
+[package]
+name = "tensorrt-infer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91.0"
+license = "MIT"
+authors = ["Dimitrii Lopanov <sexykdi@gmail.com>"]
+description = "Safe Rust wrappers for NVIDIA TensorRT inference"
+repository = "https://github.com/LdDl/tensorrt-infer"
+keywords = ["tensorrt", "cuda", "inference", "deep-learning", "gpu"]
+categories = ["science", "mathematics"]
+
+[dependencies]
+tensorrt-infer-sys = "0.1.0"
