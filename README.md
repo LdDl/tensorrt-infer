@@ -75,6 +75,10 @@ struct Model {
 - CUDA toolkit with `libcudart`
 - Engine files are not portable between GPU architectures or TensorRT versions
 
+## Real projects using this crate
+I have one which have `tensorrt-backend` feature for object detection:
+https://github.com/LdDl/object-detection-opencv-rust
+
 ## License
 
 MIT
